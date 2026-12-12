@@ -1,4 +1,4 @@
-const A = require('./analysis.js');
+import * as A from './src/analysis.js';
 const sr = 44100;
 let seed = 1; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const gauss = () => Math.sqrt(-2 * Math.log(rnd() + 1e-9)) * Math.cos(2 * Math.PI * rnd());

@@ -1,9 +1,4 @@
 /* 기타 트레몰로 분석 엔진 (브라우저/Node 공용) */
-(function (root, factory) {
-  if (typeof module === 'object' && module.exports) module.exports = factory();
-  else root.TremoloAnalysis = factory();
-})(typeof self !== 'undefined' ? self : this, function () {
-  'use strict';
 
   const NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
 
@@ -294,5 +289,4 @@
     return fb;
   }
 
-  return { analyze, detectPitch, detectOnsets, noteInfo, median, mean, std };
-});
+export { analyze, detectPitch, detectOnsets, noteInfo, median, mean, std };

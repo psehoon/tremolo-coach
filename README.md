@@ -10,7 +10,7 @@ npm run build      # dist/ 생성
 ```
 
 ## Cloudflare Pages
-- Git 연결: Build command `npm run build`, Output directory `dist`, Root directory `tremolo`
+- Git 연결: Build command `npm run build`, Output directory `dist`, Root directory 비워 둠
 - 직접 배포: `npx wrangler login` 후 `npm run deploy`
 
 ## iPhone 네이티브 앱 (Mac 필요)
